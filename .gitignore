@@ -1,0 +1,22 @@
+# 密钥与本地数据 —— 千万别提交
+.env
+memory.db
+memory.db-wal
+memory.db-shm
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志与备份
+*.log
+*.bak
+_bak*/
