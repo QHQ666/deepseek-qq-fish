@@ -303,6 +303,8 @@ def main():
             sys.exit("--db 后面要跟一个文件路径")
         path = args[i + 1]
         args = args[:i] + args[i + 2:]
+        if not args:
+            sys.exit("指定 --db 时必须提供 -i 或 SQL 语句，不能对外部数据库运行教学流程。")
     if not args:
         tour(path)
     elif args[0] in ("-i", "--interactive"):
